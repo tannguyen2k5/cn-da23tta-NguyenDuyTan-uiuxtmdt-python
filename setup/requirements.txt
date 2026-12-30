@@ -1,17 +1,15 @@
-# Xử lý dữ liệu
+# Đọc và xử lý dữ liệu
 pandas
 numpy
+openpyxl
 
-# Thống kê & tương quan (Pearson/Spearman)
+# Thống kê, mô hình
 scipy
-statsmodels
-
-# Machine Learning (Logistic Regression, Decision Tree)
 scikit-learn
 
-# Trực quan hóa
+# Biểu đồ
 matplotlib
 seaborn
 
-# Notebook (tùy chọn, để vừa code vừa trình bày kết quả)
+# Chạy notebook trên máy cá nhân
 jupyter
